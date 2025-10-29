@@ -1,0 +1,9 @@
+=========================================
+Components of the Elastic Constant Tensor
+=========================================
+Elastic Constant C11cubic = 486.094237140537 GPa
+Elastic Constant C12cubic = 224.339318257713 GPa
+Elastic Constant C44cubic = 95.4864149187422 GPa
+Bulk Modulus = 311.590957885321 GPa
+Shear Modulus = 109.64283272781 GPa
+Poisson Ratio = 0.315778043636965
